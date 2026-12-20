@@ -1,0 +1,1 @@
+package kurozato.hammeringup.data;

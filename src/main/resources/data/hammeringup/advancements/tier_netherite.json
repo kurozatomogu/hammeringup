@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "hammeringup:netherite_hammer_upgrade"
+    },
+    "title": {
+      "translate": "advancement.hammeringup.tier_netherite.title"
+    },
+    "description": {
+      "translate": "advancement.hammeringup.tier_netherite.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "hammeringup:tier_diamond"
+}

@@ -1,0 +1,31 @@
+# ビルド出力・キャッシュ
+.gradle/
+build/
+out/
+
+# IDE設定
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# マイクラ実行環境・ログ・クラッシュレポート
+run/
+runs/
+run-data/
+logs/
+crash-reports/
+*.log
+
+# ビルド済みJAR（gradlew動作に必要なものだけ残す）
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# ローカル環境・機密情報
+.env
+local.properties
+
+# OS自動生成ファイル
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+{
+  "parent": "hammeringup:item/hammer_upgrade_base",
+  "textures": {
+    "icon": "minecraft:item/diamond_pickaxe"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "hammeringup:ultimate_hammer_upgrade"
+    },
+    "title": {
+      "translate": "advancement.hammeringup.void_hook.title"
+    },
+    "description": {
+      "translate": "advancement.hammeringup.void_hook.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "hammeringup:tier_netherite"
+}

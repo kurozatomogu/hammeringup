@@ -1,0 +1,23 @@
+{
+  "parent": "hammeringup:root",
+  "display": {
+    "icon": {
+      "item": "minecraft:water_bucket"
+    },
+    "title": {
+      "translate": "advancement.hammeringup.pot_nemesis.title"
+    },
+    "description": {
+      "translate": "advancement.hammeringup.pot_nemesis.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

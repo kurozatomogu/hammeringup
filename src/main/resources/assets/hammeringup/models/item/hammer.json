@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "minecraft:item/stone_pickaxe"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "hammeringup:tier": 1.0
+      },
+      "model": "hammeringup:item/hammer_iron"
+    },
+    {
+      "predicate": {
+        "hammeringup:tier": 2.0
+      },
+      "model": "hammeringup:item/hammer_diamond"
+    },
+    {
+      "predicate": {
+        "hammeringup:tier": 3.0
+      },
+      "model": "hammeringup:item/hammer_netherite"
+    },
+    {
+      "predicate": {
+        "hammeringup:tier": 4.0
+      },
+      "model": "hammeringup:item/hammer_ultimate"
+    }
+  ]
+}

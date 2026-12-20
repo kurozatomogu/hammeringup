@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "hammeringup:iron_hammer_upgrade"
+    },
+    "title": {
+      "translate": "advancement.hammeringup.tier_iron.title"
+    },
+    "description": {
+      "translate": "advancement.hammeringup.tier_iron.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "hammeringup:root"
+}
